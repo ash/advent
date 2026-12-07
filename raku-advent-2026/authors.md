@@ -14,12 +14,12 @@ editors.
 Please also send an easy and fast way to contact you to will at coleda.com. It will be used mainly for
 reminders.
 
-1. 🕐 antononcube: [Chasing the Moon](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Chasing-the-Moon.md) 
-2. 🕐 finanalyst: Web page greetings
-3. 🕐 lizmat: 6.e so near
-4. 🕐 antononcube: [Raku AI-Agent skills](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Raku-AI-Agent-Skills.md)
-5. 🕐 tbrowder: [Santa's Checkwriter](https://github.com/tbrowder/advent/blob/main/raku-advent-2026/articles/tbrowder1.md)
-6. 🕐 ash: Raku beyond Roast: what is enough?
+1. ✅ antononcube: [Chasing the Moon](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Chasing-the-Moon.md) 
+2. ✅ finanalyst: Web page greetings
+3. ✅ lizmat: 6.e so near
+4. ✅ antononcube: [Raku AI-Agent skills](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/Raku-AI-Agent-Skills.md)
+5. ✅ tbrowder: [Santa's Checkwriter](https://github.com/tbrowder/advent/blob/main/raku-advent-2026/articles/tbrowder1.md)
+6. ✅ ash: Raku beyond Roast: what is enough?
 7. 🕐 nige: HAL NO! Reining in Santa's new Reindeer  
 8. 🕐 antononcube: [2027 is prime year!](https://github.com/antononcube/RakuForPrediction-blog/blob/main/Articles/2027-is-prime-year.md)
 9. util: Joyful Lamb(da)s
@@ -29,9 +29,9 @@ reminders.
 13. lizmat: 6.e, so now what?
 14. 🕐 ash: Raku for the web
 15. ⚠️
-16. ⚠️
-17. ash: The Raku Carol
-18. ⚠️
+16. ash: A Raku Carol
+17. ⚠️
+18. [Feel free to claim this date!] ash: How to compute a factorial in Raku and make it fast
 19. tbrowder: Santa Meets Ebenezer
 20. antononcube: Coloring the Complex Plane
 21. nige: From 3, 2, 1 to 1, 2, 3: Finding Human Flow with Raku and AI Agents
